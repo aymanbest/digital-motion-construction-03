@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/ashlar/
-  Source: https://github.com/8bsite/construction-company-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashlar Build — Renovation and extensions in Brooklyn · Demo by Digital Motion</title>
 <meta name="description" content="Ashlar Build renovates Brooklyn homes: kitchens, bathrooms, lofts, rear extensions and brownstone restoration, priced once from a measured survey.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ashlar Build — Renovation and extensions in Brooklyn">
 <meta property="og:description" content="Ashlar Build renovates Brooklyn homes: kitchens, bathrooms, lofts, rear extensions and brownstone restoration, priced once from a measured survey.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
@@ -107,10 +100,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #ffffff;
@@ -129,7 +122,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @font-face { font-family: "Host Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 103.9%; ascent-override: 98.2%; descent-override: 30.8%; line-gap-override: 0%; }
 @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 75.2%; ascent-override: 133%; descent-override: 39.9%; line-gap-override: 0%; }
 @layer base {
@@ -146,12 +139,12 @@
   .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-1); font-size: 17px; font-weight: 400; line-height: 1.5; letter-spacing: -0.005em; text-transform: none; font-style: normal; }
 @media (max-width: 600px) { .m-text { font-size: 16px; } }
@@ -205,17 +198,17 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
 .m-dim-2__label { position: relative; padding: 8px 0; writing-mode: vertical-rl; transform: rotate(180deg); background: inherit; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
   .l-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-3); }
   .chapter { display: inline-block; min-width: 10em; padding-right: 1em; vertical-align: baseline; }
   .chapter__num { margin-right: .6em; }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
   #nav .nav__bar { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: 64px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: var(--space-3); padding: 0 var(--space-1); background: var(--color-1); border-bottom: 1px solid var(--color-4); transition: transform .5s cubic-bezier(.7, 0, .2, 1); }
-  :root #nav .nav__bar:where(#nav .nav__bar[data-8b-hidden]) { transform: translateY(-100%); }
+  :root #nav .nav__bar:where(#nav .nav__bar[data-site-hidden]) { transform: translateY(-100%); }
   #nav .nav__brand { justify-self: start; font-size: 18px; font-weight: 500; letter-spacing: -0.03em; }
   #nav .nav__mid { display: flex; align-items: center; gap: 18px; }
   #nav .nav__chapter { display: flex; gap: 10px; min-width: 12em; }
@@ -241,7 +234,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
 }
 @layer base { #nav :where(#index[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
   #opening { position: relative; overflow-x: clip; }
   #opening .opening__room { position: sticky; top: 0; z-index: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--color-5); }
@@ -293,7 +286,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   @keyframes opening-loose { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
 }
 </style>
-<style data-8b-part="section:services">
+<style data-site-part="section:services">
 @layer sections {
   #services { padding: var(--space-2) var(--space-1); }
   #services .services__head { grid-column: 1 / 8; display: grid; gap: 24px; margin-bottom: 56px; }
@@ -312,7 +305,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:survey">
+<style data-site-part="section:survey">
 @layer sections {
   #survey { --survey-pad-x: clamp(44px, 9vw, 132px); --survey-pad-y: clamp(52px, 8vw, 104px); padding: var(--space-2) var(--space-1); row-gap: 56px; }
   #survey .survey__head { grid-column: 2 / 12; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: var(--space-3); row-gap: 28px; }
@@ -351,7 +344,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:work">
+<style data-site-part="section:work">
 @layer sections {
   #work { padding: var(--space-2) var(--space-1); overflow: clip; background: var(--color-2); color: var(--color-1); }
   #work .work__head { row-gap: 28px; margin-bottom: 48px; }
@@ -368,7 +361,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:materials">
+<style data-site-part="section:materials">
 @layer sections {
   #materials { padding: var(--space-2) var(--space-1); overflow: clip; }
   #materials .materials__head { row-gap: 28px; margin-bottom: 64px; }
@@ -390,7 +383,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:process">
+<style data-site-part="section:process">
 @layer sections {
   #process { padding: var(--space-2) var(--space-1); overflow: clip; }
   #process .process__stage { display: grid; grid-template-rows: auto 1fr; gap: 44px; }
@@ -419,7 +412,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:promise">
+<style data-site-part="section:promise">
 @layer sections {
   #promise { padding: var(--space-2) var(--space-1); overflow: clip; }
   #promise .promise__type { position: relative; margin-top: clamp(80px, 18vh, 200px); }
@@ -441,7 +434,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:crew">
+<style data-site-part="section:crew">
 @layer sections {
   #crew { padding: var(--space-2) var(--space-1); }
   #crew .crew__head { row-gap: 24px; align-items: end; }
@@ -462,7 +455,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:reviews">
+<style data-site-part="section:reviews">
 @layer sections {
   #reviews { padding: var(--space-2) var(--space-1); }
   #reviews .reviews__head { row-gap: 24px; margin-bottom: 64px; }
@@ -480,7 +473,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
   #faq { padding: var(--space-2) var(--space-1); }
   #faq .faq__head { row-gap: 24px; margin-bottom: 56px; }
@@ -505,7 +498,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
   #contact { padding: var(--space-2) var(--space-1); overflow: clip; }
   #contact .contact__title { font-size: clamp(54px, 11.6vw, 190px); }
@@ -536,7 +529,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
   #footer { padding: clamp(72px, 12vh, 132px) var(--space-1) 28px; background: var(--color-2); color: var(--color-1); }
   #footer .footer__top { font-size: clamp(46px, 9.4vw, 150px); padding-bottom: 8px; background-size: 100% 2px; }
@@ -549,20 +542,20 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
   @media (max-width: 480px) { #footer .footer__col { grid-column: 1 / -1; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-inout: linear(0, 0.0001 6.25%, 0.002 12.5%, 0.0048 15.625%, 0.0099 18.75%, 0.0183 21.875%, 0.0313 25%, 0.0398 26.563%, 0.0501 28.125%, 0.0621 29.688%, 0.0763 31.25%, 0.0927 32.813%, 0.1117 34.375%, 0.1334 35.938%, 0.1582 37.5%, 0.1863 39.063%, 0.2179 40.625%, 0.2534 42.188%, 0.2931 43.75%, 0.3373 45.313%, 0.3862 46.875%, 0.4404 48.438%, 0.5 50%, 0.5596 51.563%, 0.6138 53.125%, 0.6627 54.688%, 0.7069 56.25%, 0.7466 57.813%, 0.7821 59.375%, 0.8137 60.938%, 0.8418 62.5%, 0.8666 64.063%, 0.8883 65.625%, 0.9073 67.188%, 0.9237 68.75%, 0.9379 70.313%, 0.9499 71.875%, 0.9602 73.438%, 0.9688 75%, 0.9817 78.125%, 0.9901 81.25%, 0.9952 84.375%, 0.998 87.5%, 0.9999 93.75%, 1); --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1%, 0.3201 5.6%, 0.3864 7.1%, 0.4501 8.7%, 0.5071 10.3%, 0.5612 12%, 0.6122 13.8%, 0.6574 15.6%, 0.7016 17.6%, 0.7404 19.6%, 0.776 21.7%, 0.8084 23.9%, 0.8376 26.2%, 0.8648 28.7%, 0.8861 31%, 0.9058 33.5%, 0.9231 36.1%, 0.9385 38.9%, 0.9516 41.8%, 0.9629 44.9%, 0.9723 48.2%, 0.98 51.7%, 0.9903 59%, 0.9964 68%, 0.9991 79.6%, 1); }
-[data-8b-motion~="rise"] { animation-name: motion-rise-translate, motion-rise-opacity; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"].is-in { animation-play-state: running; }
-[data-8b-motion~="frame"] { animation-name: motion-frame-clippath; animation-duration: 1.2s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="frame"].is-in { animation-play-state: running; }
-[data-8b-motion~="frame"] img { animation-name: motion-frame-img-scale; animation-duration: 1.4s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="frame"].is-in img { animation-play-state: running; }
-[data-8b-motion~="measure"] > :is(.m-dim__line, .m-dim-2__line) { animation-name: motion-measure-x; animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="measure"] > .m-dim-2__line { animation-name: motion-measure-y; }
-[data-8b-motion~="measure"] > :is(.m-dim__label, .m-dim-2__label) { animation-name: motion-measure-label; animation-duration: 0.4s; animation-delay: 0.55s; animation-timing-function: linear; animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="measure"].is-in > * { animation-play-state: running; }
+[data-site-motion~="rise"] { animation-name: motion-rise-translate, motion-rise-opacity; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"].is-in { animation-play-state: running; }
+[data-site-motion~="frame"] { animation-name: motion-frame-clippath; animation-duration: 1.2s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="frame"].is-in { animation-play-state: running; }
+[data-site-motion~="frame"] img { animation-name: motion-frame-img-scale; animation-duration: 1.4s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="frame"].is-in img { animation-play-state: running; }
+[data-site-motion~="measure"] > :is(.m-dim__line, .m-dim-2__line) { animation-name: motion-measure-x; animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="measure"] > .m-dim-2__line { animation-name: motion-measure-y; }
+[data-site-motion~="measure"] > :is(.m-dim__label, .m-dim-2__label) { animation-name: motion-measure-label; animation-duration: 0.4s; animation-delay: 0.55s; animation-timing-function: linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="measure"].is-in > * { animation-play-state: running; }
 @keyframes motion-measure-x { 0% { scale: 0 1; } 100% { scale: 1; } }
 @keyframes motion-measure-y { 0% { scale: 1 0; } 100% { scale: 1; } }
 @keyframes motion-measure-label { 0% { opacity: 0; } 100% { opacity: 1; } }
@@ -573,7 +566,7 @@ html { --ease-power3-inout: linear(0, 0.0001 6.25%, 0.002 12.5%, 0.0048 15.625%,
 }
 }
 </style>
-<style data-8b-part="scene:services-index" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:services-index" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
     #services .services__frame img { transform-origin: 50% 100%; }
@@ -619,7 +612,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:work-gather" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:work-gather" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 @media (min-width: 801px) {
@@ -654,7 +647,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:materials-fan" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:materials-fan" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #materials .materials__strips { view-timeline: --materials-t block; }
@@ -678,7 +671,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:process-courses" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:process-courses" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 @media (min-width: 900px) {
@@ -700,7 +693,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:promise-stack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:promise-stack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #promise .promise__type { view-timeline: --promise-t1 block; }
@@ -716,7 +709,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:reviews-stack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:reviews-stack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
     #reviews .review { position: sticky; }
@@ -752,7 +745,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:contact-lines" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:contact-lines" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
@@ -768,7 +761,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --opening-a { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --opening-b { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --opening-c { syntax: '<number>'; inherits: true; initial-value: 0; }
@@ -812,8 +805,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </head>
 <body>
 <!-- navigation: top bar: wordmark, current chapter with previous/next arrows, Book a visit, Index overlay -->
-<header id="nav" data-8b-section="navigation">
-  <div class="nav__bar" data-8b-bar="hide" data-8b-bar-after="112px">
+<header id="nav" data-site-section="navigation">
+  <div class="nav__bar" data-site-bar="hide" data-site-bar-after="112px">
     <a class="nav__brand" href="#opening">Ashlar Build</a>
     <div class="nav__mid">
       <p class="nav__chapter m-text-4"><span class="visually-hidden">Current chapter: </span><span class="nav__num">01</span><span class="nav__label">( Practice )</span></p>
@@ -828,7 +821,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <span class="m-text-8">( Index )</span>
       <button class="m-icon-btn index__close" type="button" aria-label="Close index" popovertarget="index" popovertargetaction="hide" autofocus><svg class="m-icon-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </div>
-    <ol class="index__list" data-8b-items>
+    <ol class="index__list" data-site-items>
       <li><a href="#opening"><span class="index__num m-text-8">01</span><span class="m-text-3">Practice</span></a></li>
       <li><a href="#services"><span class="index__num m-text-8">02</span><span class="m-text-3">Services</span></a></li>
       <li><a href="#survey"><span class="index__num m-text-8">03</span><span class="m-text-3">Survey</span></a></li>
@@ -841,13 +834,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <li><a href="#faq"><span class="index__num m-text-8">10</span><span class="m-text-3">Questions</span></a></li>
       <li><a href="#contact"><span class="index__num m-text-8">11</span><span class="m-text-3">Visit</span></a></li>
     </ol>
-    <p class="index__foot m-text-8">( Brooklyn, NY ) · <a data-8b-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></p>
+    <p class="index__foot m-text-8">( Brooklyn, NY ) · <a data-site-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></p>
   </div>
 </header>
 
 <main id="main">
 <!-- opening: first screen: headline, lead, two buttons and a wall of grey blocks; second screen: room photo with a statement panel and three facts (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="opening__room">
     <img src="https://images.unsplash.com/photo-1666585607888-3f6fe0b323d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8YXJjaGl0ZWN0JTIwZGVzaWduZWQlMjBob21lJTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5MTM2ODA3N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" width="1600" height="1067" alt="A renovated open-plan living room with a long window over the city" fetchpriority="high">
   </div>
@@ -863,7 +856,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </div>
     </div>
-    <div class="wall" aria-hidden="true" data-8b-box="opening-wall@section">
+    <div class="wall" aria-hidden="true" data-site-box="opening-wall@section">
       <div class="wall__joints"></div>
       <div class="wall__course"><span class="wall__block wall__block--b"><i></i></span><span class="wall__block wall__block--a"><i></i></span><span class="wall__block wall__block--b"><i></i></span></div>
       <div class="wall__course"><span class="wall__block wall__block--half wall__block--a"><i></i></span><span class="wall__block wall__block--c"><i></i></span><span class="wall__block wall__block--b"><i></i></span><span class="wall__block wall__block--half wall__block--a"><i></i></span></div>
@@ -887,19 +880,19 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- services: list of services with duration and starting price beside a sticky photo frame (demo: kitchens, bathrooms, lofts, extensions, restoration) (animation: scene:services-index) -->
-<section id="services" class="l-grid" data-8b-section="services" aria-labelledby="services-title">
+<section id="services" class="l-grid" data-site-section="services" aria-labelledby="services-title">
   <div class="services__head">
-    <h2 id="services-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">Five kinds of job, one way of working</h2>
+    <h2 id="services-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">Five kinds of job, one way of working</h2>
     <p class="m-text-5"><span class="chapter m-text-8"><span class="chapter__num">02</span><span class="chapter__label">( Services )</span></span>We only take on what our own crew can build well, start to finish.</p>
   </div>
-  <div class="services__frame" data-8b-items data-8b-fixed="5">
+  <div class="services__frame" data-site-items data-site-fixed="5">
     <img src="https://images.unsplash.com/photo-1638541363822-6f4c189b5cf7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8bW9kZXJuJTIwa2l0Y2hlbiUyMGludGVyaW9yJTIwd2hpdGV8ZW58MXwwfHx8MTc5MTM2NTgyMHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=840&amp;q=60" width="1600" height="1067" alt="A white kitchen with flat cabinets, a stone worktop and steel appliances" loading="lazy">
     <img src="https://images.unsplash.com/photo-1691036365036-71da57ac5919?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8YmF0aHJvb20lMjB0aWxlcyUyMGludGVyaW9yfGVufDF8MXx8fDE3OTEzNjU4MjF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" width="1600" height="2000" alt="A narrow bathroom with plaster-pink walls, a ribbed door and black fittings" loading="lazy">
     <img src="https://images.unsplash.com/photo-1723257124316-e1795861c8c8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8bG9mdCUyMGNvbnZlcnNpb24lMjBiZWRyb29tfGVufDF8MHx8fDE3OTEzNjU4NDZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=840&amp;q=60" width="1600" height="1067" alt="An attic bedroom under a sloping ceiling with a skylight" loading="lazy">
     <img src="https://images.unsplash.com/photo-1754063257992-bb9eabdbdd86?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjByZWFyJTIwZXh0ZW5zaW9uJTIwaG91c2V8ZW58MXwwfHx8MTc5MTM2NTgyMnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=710&amp;q=60" width="1600" height="1272" alt="A white rear extension with wide glass doors on to a paved yard" loading="lazy">
     <img src="https://images.unsplash.com/photo-1556971014-c739dd2a762f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8YnJvd25zdG9uZSUyMGludGVyaW9yJTIwc3RhaXJjYXNlfGVufDF8MXx8fDE3OTEzNjU4MjN8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" width="1600" height="2133" alt="A restored curved staircase with a dark green wall and a tall window" loading="lazy">
   </div>
-  <ul class="services__list" data-8b-items>
+  <ul class="services__list" data-site-items>
     <li class="svc">
       <h3 class="m-text-7">Kitchens</h3>
       <p class="m-text">Layouts that move plumbing and walls, not just doors. Cabinetry made in our own shop in Gowanus.</p>
@@ -929,10 +922,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- survey: how quoting works: a measured photo with red dimension lines and four numbered notes -->
-<section id="survey" class="l-grid" data-8b-section="survey" aria-labelledby="survey-title">
+<section id="survey" class="l-grid" data-site-section="survey" aria-labelledby="survey-title">
   <div class="survey__head">
-    <h2 id="survey-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">A fixed price, from a measured survey.</h2>
-    <p class="survey__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">03</span><span class="chapter__label">( Survey )</span></span>Before we quote, two of us spend half a day in your house. What follows is a drawing, a schedule and one number.</p>
+    <h2 id="survey-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">A fixed price, from a measured survey.</h2>
+    <p class="survey__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">03</span><span class="chapter__label">( Survey )</span></span>Before we quote, two of us spend half a day in your house. What follows is a drawing, a schedule and one number.</p>
   </div>
   <figure class="survey__drawing">
     <div class="survey__zone">
@@ -940,28 +933,28 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <span class="survey__x survey__x--tr" aria-hidden="true"></span>
       <span class="survey__x survey__x--bl" aria-hidden="true"></span>
       <span class="survey__x survey__x--br" aria-hidden="true"></span>
-      <div class="m-dim survey__width" data-8b-motion="measure" data-8b-enter="86%"><span class="m-dim__line"></span><span class="m-dim__label">Width 15′ 10″</span></div>
-      <div class="m-dim-2 survey__height" data-8b-motion="measure" data-8b-enter="86%"><span class="m-dim-2__line"></span><span class="m-dim-2__label">Height 9′ 8″</span></div>
-      <div class="survey__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1656733911001-16912b79d2bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8aG91c2UlMjByZW5vdmF0aW9uJTIwaW50ZXJpb3IlMjBndXR0ZWR8ZW58MXwwfHx8MTc5MTM2NTg0N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=820&amp;q=60" width="1600" height="1069" alt="A parlour floor stripped back to its joists and old brick before the work begins" loading="lazy"></div>
+      <div class="m-dim survey__width" data-site-motion="measure" data-site-enter="86%"><span class="m-dim__line"></span><span class="m-dim__label">Width 15′ 10″</span></div>
+      <div class="m-dim-2 survey__height" data-site-motion="measure" data-site-enter="86%"><span class="m-dim-2__line"></span><span class="m-dim-2__label">Height 9′ 8″</span></div>
+      <div class="survey__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1656733911001-16912b79d2bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8aG91c2UlMjByZW5vdmF0aW9uJTIwaW50ZXJpb3IlMjBndXR0ZWR8ZW58MXwwfHx8MTc5MTM2NTg0N3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=820&amp;q=60" width="1600" height="1069" alt="A parlour floor stripped back to its joists and old brick before the work begins" loading="lazy"></div>
     </div>
     <figcaption class="m-text-8">( Parlour floor, Clinton Hill — the day of the survey )</figcaption>
   </figure>
-  <ol class="survey__notes" data-8b-items>
-    <li data-8b-motion="rise" data-8b-enter="92%"><p class="note__label m-text-8"><span>01</span><span>( Measure )</span></p><p class="m-text">Every wall, opening and floor level, drawn to the quarter inch and sent to you as a PDF.</p></li>
-    <li data-8b-motion="rise" data-8b-enter="92%"><p class="note__label m-text-8"><span>02</span><span>( Open up )</span></p><p class="m-text">With your permission we lift a board or two: joists and wiring decide the price, not guesses.</p></li>
-    <li data-8b-motion="rise" data-8b-enter="92%"><p class="note__label m-text-8"><span>03</span><span>( Price )</span></p><p class="m-text">One number per room, itemised and valid for sixty days. Changes are priced before they are built.</p></li>
-    <li data-8b-motion="rise" data-8b-enter="92%"><p class="note__label m-text-8"><span>04</span><span>( Cost )</span></p><p class="m-text">The survey costs $450 and comes off the job if you go ahead with us.</p></li>
+  <ol class="survey__notes" data-site-items>
+    <li data-site-motion="rise" data-site-enter="92%"><p class="note__label m-text-8"><span>01</span><span>( Measure )</span></p><p class="m-text">Every wall, opening and floor level, drawn to the quarter inch and sent to you as a PDF.</p></li>
+    <li data-site-motion="rise" data-site-enter="92%"><p class="note__label m-text-8"><span>02</span><span>( Open up )</span></p><p class="m-text">With your permission we lift a board or two: joists and wiring decide the price, not guesses.</p></li>
+    <li data-site-motion="rise" data-site-enter="92%"><p class="note__label m-text-8"><span>03</span><span>( Price )</span></p><p class="m-text">One number per room, itemised and valid for sixty days. Changes are priced before they are built.</p></li>
+    <li data-site-motion="rise" data-site-enter="92%"><p class="note__label m-text-8"><span>04</span><span>( Cost )</span></p><p class="m-text">The survey costs $450 and comes off the job if you go ahead with us.</p></li>
   </ol>
 </section>
 
 <!-- work: black gallery: twelve project photos with room and neighbourhood captions (animation: scene:work-gather) -->
-<section id="work" data-8b-section="work" aria-labelledby="work-title">
+<section id="work" data-site-section="work" aria-labelledby="work-title">
   <div class="work__stage">
   <div class="work__head l-grid">
-    <h2 id="work-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">Rooms we handed back</h2>
-    <p class="work__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-4"><span class="chapter__num">04</span><span class="chapter__label">( Work )</span></span>Twelve rooms from the last eighteen months, photographed the week the keys went back.</p>
+    <h2 id="work-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">Rooms we handed back</h2>
+    <p class="work__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-4"><span class="chapter__num">04</span><span class="chapter__label">( Work )</span></span>Twelve rooms from the last eighteen months, photographed the week the keys went back.</p>
   </div>
-  <ul class="work__sheet" data-8b-items data-8b-fixed="12">
+  <ul class="work__sheet" data-site-items data-site-fixed="12">
     <li class="work__item" style="--work-d: 0.384; --work-rx: 0.4952; --work-ry: 0.4523; --work-s: 0.1529; --work-r: -3.73deg; --work-oy: -93.59%"><figure><div class="work__photo"><img src="https://images.unsplash.com/photo-1669476441555-3d8d8200e5fe?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8b2FrJTIwZmxvb3IlMjBpbnRlcmlvciUyMGRldGFpbHxlbnwxfDF8fHwxNzkxMzY1ODQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Oak floorboards in low sun beside a tall window" loading="lazy"></div><figcaption class="m-text-4">Living room — Clinton Hill</figcaption></figure></li>
     <li class="work__item" style="--work-d: 0.3483; --work-rx: 0.1916; --work-ry: 0.2981; --work-s: 0.2724; --work-r: -10.1845deg; --work-oy: -93.59%"><figure><div class="work__photo"><img src="https://images.unsplash.com/photo-1722942116037-97e84b56c990?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8b2FrJTIwZmxvb3IlMjBpbnRlcmlvciUyMGRldGFpbHxlbnwxfDF8fHwxNzkxMzY1ODQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="A white panelled door opening on to a herringbone oak floor" loading="lazy"></div><figcaption class="m-text-4">Hall and doors — Ditmas Park</figcaption></figure></li>
     <li class="work__item" style="--work-d: 0.7909; --work-rx: 0.2706; --work-ry: 0.0065; --work-s: 0.1811; --work-r: 12.8745deg; --work-oy: -54.67%"><figure><div class="work__photo"><img src="https://images.unsplash.com/photo-1750658080060-54668f9dd29a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8a2l0Y2hlbiUyMGRldGFpbCUyMHNpbmslMjB3aW5kb3d8ZW58MXwxfHx8MTc5MTM2NTg0OXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Morning light through a kitchen window over the sink" loading="lazy"></div><figcaption class="m-text-4">Kitchen window — Bed-Stuy</figcaption></figure></li>
@@ -979,12 +972,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- materials: five material strips with a photo, name and use (demo: plaster, oak, marble, slate, steel) (animation: scene:materials-fan) -->
-<section id="materials" data-8b-section="materials" aria-labelledby="materials-title">
+<section id="materials" data-site-section="materials" aria-labelledby="materials-title">
   <div class="materials__head l-grid">
-    <h2 id="materials-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">Five materials we keep coming back to</h2>
-    <p class="materials__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">05</span><span class="chapter__label">( Materials )</span></span>A small palette on purpose: fewer suppliers, fewer joints, and a house that reads as one piece.</p>
+    <h2 id="materials-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">Five materials we keep coming back to</h2>
+    <p class="materials__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">05</span><span class="chapter__label">( Materials )</span></span>A small palette on purpose: fewer suppliers, fewer joints, and a house that reads as one piece.</p>
   </div>
-  <ul class="materials__strips" data-8b-items>
+  <ul class="materials__strips" data-site-items>
     <li class="mat"><figure><div class="mat__photo"><img src="https://images.unsplash.com/photo-1708894462826-ba3fa93b41b7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8bGltZSUyMHBsYXN0ZXIlMjB3YWxsJTIwdGV4dHVyZXxlbnwxfDF8fHwxNzkxMzY1ODc1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=270&amp;q=60" width="1600" height="2844" alt="Smooth grey lime plaster with soft trowel marks" loading="lazy"></div><figcaption><h3 class="m-text-7">Lime plaster</h3><p class="m-text">Walls and ceilings in old brick houses. It breathes, so damp can leave.</p></figcaption></figure><span class="mat__tone" aria-hidden="true"></span></li>
     <li class="mat"><figure><div class="mat__photo"><img src="https://images.unsplash.com/photo-1785333765025-3796bb7d1ce2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8b2FrJTIwZmxvb3IlMjBpbnRlcmlvciUyMGRldGFpbHxlbnwxfDF8fHwxNzkxMzY1ODQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=360&amp;q=60" width="1600" height="2133" alt="White oak boards with a strong grain in late sun" loading="lazy"></div><figcaption><h3 class="m-text-7">White oak</h3><p class="m-text">Floors and stair treads, oiled not lacquered, so a scratch sands out.</p></figcaption></figure><span class="mat__tone" aria-hidden="true"></span></li>
     <li class="mat"><figure><div class="mat__photo"><img src="https://images.unsplash.com/photo-1789302557782-6c7be5165e06?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTV8fG1hcmJsZSUyMHRleHR1cmUlMjB3aGl0ZXxlbnwxfDF8fHwxNzkxMzY1ODc2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=320&amp;q=60" width="1600" height="2400" alt="White marble tiles with grey veins laid in a grid" loading="lazy"></div><figcaption><h3 class="m-text-7">Marble</h3><p class="m-text">Bathroom walls and worktops, honed so it wears evenly.</p></figcaption></figure><span class="mat__tone" aria-hidden="true"></span></li>
@@ -994,13 +987,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- process: five work stages laid as blocks of a wall, each with a week range (animation: scene:process-courses) -->
-<section id="process" data-8b-section="process" aria-labelledby="process-title">
+<section id="process" data-site-section="process" aria-labelledby="process-title">
   <div class="process__stage">
     <div class="process__head l-grid">
-      <h2 id="process-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">Built in the order a house is built</h2>
-      <p class="process__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">06</span><span class="chapter__label">( Order of work )</span></span>Every job runs the same five stages. You get the schedule on day one and photos every Friday.</p>
+      <h2 id="process-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">Built in the order a house is built</h2>
+      <p class="process__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">06</span><span class="chapter__label">( Order of work )</span></span>Every job runs the same five stages. You get the schedule on day one and photos every Friday.</p>
     </div>
-    <ol class="process__wall" data-8b-items data-8b-fixed="5">
+    <ol class="process__wall" data-site-items data-site-fixed="5">
       <li class="step m-surface" style="--process-li-step-translate-from: -60vw; --process-li-step-rotate-from: -4deg"><span class="step__num m-text-4">01</span><h3 class="m-text-7">Survey</h3><p class="m-text">Measured drawings, opening up, one fixed number.</p><p class="step__when m-text-4">Week 0</p></li>
       <li class="step m-surface-3" style="--process-li-step-translate-from: 60vw; --process-li-step-rotate-from: 4deg"><span class="step__num m-text-4">02</span><h3 class="m-text-7">Strip-out</h3><p class="m-text">Protection first, then everything we said would go, and nothing else.</p><p class="step__when m-text-4">Week 1</p></li>
       <li class="step-blank" aria-hidden="true"></li>
@@ -1013,7 +1006,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- promise: guarantees: one huge condensed word and three written promises (animation: scene:promise-stack) -->
-<section id="promise" data-8b-section="promise" aria-labelledby="promise-title">
+<section id="promise" data-site-section="promise" aria-labelledby="promise-title">
   <div class="promise__type">
     <span class="promise__copy m-text-6" style="--len:5" aria-hidden="true">Fixed</span>
     <span class="promise__copy m-text-6" style="--len:5" aria-hidden="true">Fixed</span>
@@ -1023,7 +1016,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
   <div class="promise__body l-grid">
     <p class="promise__intro m-text-5"><span class="chapter m-text-8"><span class="chapter__num">07</span><span class="chapter__label">( Promise )</span></span>Three things we put in writing and sign with the contract.</p>
-    <ul class="promise__list" data-8b-items>
+    <ul class="promise__list" data-site-items>
       <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Fixed price</h3><p class="m-text">The number on your survey is the number on the last invoice, unless you change the plan.</p></li>
       <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Fixed date</h3><p class="m-text">You get a handover date before we start. If we miss it, we pay you $250 for every working day.</p></li>
       <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Ten years</h3><p class="m-text">Structure and waterproofing are guaranteed for ten years, and the guarantee moves with the house if you sell.</p></li>
@@ -1032,27 +1025,27 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- crew: team row: five portraits at varied heights with name and trade, Shuffle button -->
-<section id="crew" data-8b-section="crew" aria-labelledby="crew-title">
+<section id="crew" data-site-section="crew" aria-labelledby="crew-title">
   <div class="crew__head l-grid">
-    <h2 id="crew-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">The people who quote are the people on site</h2>
+    <h2 id="crew-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">The people who quote are the people on site</h2>
     <p class="crew__intro m-text-5"><span class="chapter m-text-8"><span class="chapter__num">08</span><span class="chapter__label">( Crew )</span></span>Fourteen of us, all on payroll. No subcontractor you have not met.</p>
   </div>
-  <ul id="crew-row" class="crew__row" data-8b-items>
-    <li class="person"><figure><div class="person__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1679679811837-c28b2586f533?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y29uc3RydWN0aW9uJTIwd29ya2VyJTIwcG9ydHJhaXR8ZW58MXwxfHx8MTc5MTM2NTg3OXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2389" alt="Joe Brennan, smiling, in a grey work shirt" loading="lazy"></div><figcaption><span class="m-text-7">Joe Brennan</span><span class="m-text-8">Site lead · 16 years</span></figcaption></figure></li>
-    <li class="person"><figure><div class="person__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1649219025875-382701c15558?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8YXJjaGl0ZWN0JTIwd29tYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA3fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2000" alt="Ines Varga standing by a window in a black and white portrait" loading="lazy"></div><figcaption><span class="m-text-7">Ines Varga</span><span class="m-text-8">Surveyor and estimator · 9 years</span></figcaption></figure></li>
-    <li class="person"><figure><div class="person__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1787672357797-f5fa35bb0d18?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" width="1600" height="2205" alt="Kwame Asante in a blue work uniform with his arms crossed" loading="lazy"></div><figcaption><span class="m-text-7">Kwame Asante</span><span class="m-text-8">Electrician · 12 years</span></figcaption></figure></li>
-    <li class="person"><figure><div class="person__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1660074127797-1c429fbb8cd6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Rafael Ortiz in glasses and a high-visibility vest" loading="lazy"></div><figcaption><span class="m-text-7">Rafael Ortiz</span><span class="m-text-8">Plumber · 8 years</span></figcaption></figure></li>
-    <li class="person"><figure><div class="person__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1645564977352-10a805bbdc1b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Mehmet Kaya in a dark jacket, smiling" loading="lazy"></div><figcaption><span class="m-text-7">Mehmet Kaya</span><span class="m-text-8">Plasterer · 22 years</span></figcaption></figure></li>
+  <ul id="crew-row" class="crew__row" data-site-items>
+    <li class="person"><figure><div class="person__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1679679811837-c28b2586f533?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y29uc3RydWN0aW9uJTIwd29ya2VyJTIwcG9ydHJhaXR8ZW58MXwxfHx8MTc5MTM2NTg3OXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2389" alt="Joe Brennan, smiling, in a grey work shirt" loading="lazy"></div><figcaption><span class="m-text-7">Joe Brennan</span><span class="m-text-8">Site lead · 16 years</span></figcaption></figure></li>
+    <li class="person"><figure><div class="person__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1649219025875-382701c15558?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8YXJjaGl0ZWN0JTIwd29tYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA3fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2000" alt="Ines Varga standing by a window in a black and white portrait" loading="lazy"></div><figcaption><span class="m-text-7">Ines Varga</span><span class="m-text-8">Surveyor and estimator · 9 years</span></figcaption></figure></li>
+    <li class="person"><figure><div class="person__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1787672357797-f5fa35bb0d18?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" width="1600" height="2205" alt="Kwame Asante in a blue work uniform with his arms crossed" loading="lazy"></div><figcaption><span class="m-text-7">Kwame Asante</span><span class="m-text-8">Electrician · 12 years</span></figcaption></figure></li>
+    <li class="person"><figure><div class="person__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1660074127797-1c429fbb8cd6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Rafael Ortiz in glasses and a high-visibility vest" loading="lazy"></div><figcaption><span class="m-text-7">Rafael Ortiz</span><span class="m-text-8">Plumber · 8 years</span></figcaption></figure></li>
+    <li class="person"><figure><div class="person__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1645564977352-10a805bbdc1b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxMzY4MTA2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" width="1600" height="2400" alt="Mehmet Kaya in a dark jacket, smiling" loading="lazy"></div><figcaption><span class="m-text-7">Mehmet Kaya</span><span class="m-text-8">Plasterer · 22 years</span></figcaption></figure></li>
   </ul>
 </section>
 
 <!-- reviews: four client quotes on grey-to-black cards that stack as you scroll (animation: scene:reviews-stack) -->
-<section id="reviews" data-8b-section="reviews" aria-labelledby="reviews-title">
+<section id="reviews" data-site-section="reviews" aria-labelledby="reviews-title">
   <div class="reviews__head l-grid">
-    <h2 id="reviews-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">What people say after handover</h2>
-    <p class="reviews__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">09</span><span class="chapter__label">( Reviews )</span></span>Four clients from the last two years, in their own words.</p>
+    <h2 id="reviews-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">What people say after handover</h2>
+    <p class="reviews__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">09</span><span class="chapter__label">( Reviews )</span></span>Four clients from the last two years, in their own words.</p>
   </div>
-  <ul class="reviews__stack" data-8b-items data-8b-fixed="4">
+  <ul class="reviews__stack" data-site-items data-site-fixed="4">
     <li class="review m-surface"><blockquote class="review__body"><p class="review__quote m-text-3">“They told us the week the floor would go down, and that is the week it went down. Nobody had ever done that to us.”</p><p class="review__who"><span class="m-text-7">Priya and Sam Okafor</span><span class="m-text-4">Rear extension · Ditmas Park · 2025</span></p></blockquote></li>
     <li class="review m-surface-2"><blockquote class="review__body"><p class="review__quote m-text-3">“Joe answered every text before nine at night. The snag list had four items and they were gone in two days.”</p><p class="review__who"><span class="m-text-7">Hannah Lowe</span><span class="m-text-4">Kitchen · Park Slope · 2024</span></p></blockquote></li>
     <li class="review m-surface-3"><blockquote class="review__body"><p class="review__quote m-text-3">“We kept the 1890 stair and the plaster cornice. Three other builders wanted to rip them out.”</p><p class="review__who"><span class="m-text-7">Daniel Reyes</span><span class="m-text-4">Restoration · Crown Heights · 2024</span></p></blockquote></li>
@@ -1061,39 +1054,39 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- faq: questions and answers (native <details>) -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="faq__head l-grid">
-    <h2 id="faq-title" class="m-text-3" data-8b-motion="rise" data-8b-enter="92%">Before you call</h2>
-    <p class="faq__intro m-text-5" data-8b-motion="rise" data-8b-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">10</span><span class="chapter__label">( Questions )</span></span>The six things people ask us first.</p>
+    <h2 id="faq-title" class="m-text-3" data-site-motion="rise" data-site-enter="92%">Before you call</h2>
+    <p class="faq__intro m-text-5" data-site-motion="rise" data-site-enter="92%"><span class="chapter m-text-8"><span class="chapter__num">10</span><span class="chapter__label">( Questions )</span></span>The six things people ask us first.</p>
   </div>
-  <div class="faq__list" data-8b-items>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Area )</span><span class="m-text-7">Where do you work?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">Brooklyn and the western half of Queens. For a whole-house job we also travel to Manhattan and Jersey City.</p></div></details>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Size )</span><span class="m-text-7">What is the smallest job you take?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">A single bathroom. We do not take repairs or handyman work; we are not set up to do them well.</p></div></details>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Permits )</span><span class="m-text-7">Who deals with permits and inspections?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">We do. Our expediter files the drawings, books every inspection and keeps the permit in your window.</p></div></details>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Living in )</span><span class="m-text-7">Can we stay in the house?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">For kitchens and bathrooms, usually yes. We seal off the work area with dust walls and leave you a temporary sink.</p></div></details>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Payment )</span><span class="m-text-7">How do payments work?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">A ten percent deposit, then a payment as each stage passes inspection. Never ahead of the work.</p></div></details>
-    <details class="faq__item" data-8b-motion="rise" data-8b-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Start )</span><span class="m-text-7">How soon can you start?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">Surveys within two weeks of your call. Building usually starts six to ten weeks after you sign.</p></div></details>
+  <div class="faq__list" data-site-items>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Area )</span><span class="m-text-7">Where do you work?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">Brooklyn and the western half of Queens. For a whole-house job we also travel to Manhattan and Jersey City.</p></div></details>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Size )</span><span class="m-text-7">What is the smallest job you take?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">A single bathroom. We do not take repairs or handyman work; we are not set up to do them well.</p></div></details>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Permits )</span><span class="m-text-7">Who deals with permits and inspections?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">We do. Our expediter files the drawings, books every inspection and keeps the permit in your window.</p></div></details>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Living in )</span><span class="m-text-7">Can we stay in the house?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">For kitchens and bathrooms, usually yes. We seal off the work area with dust walls and leave you a temporary sink.</p></div></details>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Payment )</span><span class="m-text-7">How do payments work?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">A ten percent deposit, then a payment as each stage passes inspection. Never ahead of the work.</p></div></details>
+    <details class="faq__item" data-site-motion="rise" data-site-enter="92%"><summary class="faq__q"><span class="faq__label m-text-8">( Start )</span><span class="m-text-7">How soon can you start?</span><span class="faq__sign" aria-hidden="true"></span></summary><div class="faq__a"><p class="m-text">Surveys within two weeks of your call. Building usually starts six to ten weeks after you sign.</p></div></details>
   </div>
 </section>
 
 <!-- contact: site-visit request: address, phone, email, hours, a photo and a form (placeholders) (animation: scene:contact-lines) -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <h2 id="contact-title" class="contact__title m-text-2"><span class="contact__line contact__line--a">Book a</span> <span class="contact__line contact__line--b">site visit</span></h2>
   <div class="contact__grid l-grid">
     <div class="contact__info">
       <p class="m-text-5"><span class="chapter m-text-8"><span class="chapter__num">11</span><span class="chapter__label">( Visit )</span></span>Tell us about the house and we will call within one working day to book the survey.</p>
       <dl class="contact__details">
         <dt class="m-text-8">Office</dt><dd class="m-text">100 Example Street, Brooklyn, NY 11217</dd>
-        <dt class="m-text-8">Phone</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></dd>
-        <dt class="m-text-8">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:hello@ashlarbuild.example">hello@ashlarbuild.example</a></dd>
+        <dt class="m-text-8">Phone</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></dd>
+        <dt class="m-text-8">Email</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link" href="mailto:hello@ashlarbuild.example">hello@ashlarbuild.example</a></dd>
         <dt class="m-text-8">Hours</dt><dd class="m-text">Monday to Friday, 7:30–17:00. Saturdays by appointment.</dd>
       </dl>
-      <figure class="contact__photo" data-8b-motion="frame"><img src="https://images.unsplash.com/photo-1649560065937-8405481a53d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8YnJvb2tseW4lMjBicm93bnN0b25lfGVufDF8MXx8fDE3OTEzNjU4NDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" width="1600" height="2591" alt="A row of Brooklyn brownstones with bay windows and stoops" loading="lazy"></figure>
+      <figure class="contact__photo" data-site-motion="frame"><img src="https://images.unsplash.com/photo-1649560065937-8405481a53d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8YnJvb2tseW4lMjBicm93bnN0b25lfGVufDF8MXx8fDE3OTEzNjU4NDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" width="1600" height="2591" alt="A row of Brooklyn brownstones with bay windows and stoops" loading="lazy"></figure>
     </div>
-    <form data-8b-placeholder="form" class="contact__form" action="#" method="post">
+    <form data-site-placeholder="form" class="contact__form" action="#" method="post">
       <span class="contact__sheet" aria-hidden="true"></span>
-      <div class="m-dim contact__width" data-8b-motion="measure" data-8b-enter="86%" aria-hidden="true"><span class="m-dim__line"></span><span class="m-dim__label">Half a day on site</span></div>
-      <div class="m-dim-2 contact__height" data-8b-motion="measure" data-8b-enter="86%" aria-hidden="true"><span class="m-dim-2__line"></span><span class="m-dim-2__label">One fixed number</span></div>
+      <div class="m-dim contact__width" data-site-motion="measure" data-site-enter="86%" aria-hidden="true"><span class="m-dim__line"></span><span class="m-dim__label">Half a day on site</span></div>
+      <div class="m-dim-2 contact__height" data-site-motion="measure" data-site-enter="86%" aria-hidden="true"><span class="m-dim-2__line"></span><span class="m-dim-2__label">One fixed number</span></div>
       <div class="contact__pair">
         <label class="m-field"><span class="m-field__label">Your name</span><input class="m-field__input" name="name" type="text" autocomplete="name" required></label>
         <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__input" name="phone" type="tel" autocomplete="tel"></label>
@@ -1113,26 +1106,26 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 </main>
 
-<!-- footer: black footer: big back-to-top link, address, contacts, section links, licence line, copyright and the Design: 8B credit -->
-<footer id="footer" data-8b-section="footer">
-  <a class="footer__top m-link m-text-2" href="#opening" data-8b-motion="rise" data-8b-enter="92%">Back to 01 Practice ↑</a>
+
+<footer id="footer" data-site-section="footer">
+  <a class="footer__top m-link m-text-2" href="#opening" data-site-motion="rise" data-site-enter="92%">Back to 01 Practice ↑</a>
   <div class="footer__cols l-grid">
     <div class="footer__col"><p class="m-text-7">Ashlar Build</p><p class="m-text">100 Example Street<br>Brooklyn, NY 11217</p></div>
-    <div class="footer__col"><p class="m-text-4">Talk to us</p><ul class="m-text"><li><a data-8b-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></li><li><a data-8b-placeholder="email" class="m-link" href="mailto:hello@ashlarbuild.example">hello@ashlarbuild.example</a></li></ul></div>
+    <div class="footer__col"><p class="m-text-4">Talk to us</p><ul class="m-text"><li><a data-site-placeholder="phone" class="m-link" href="tel:+17180000000">(718) 000-0000</a></li><li><a data-site-placeholder="email" class="m-link" href="mailto:hello@ashlarbuild.example">hello@ashlarbuild.example</a></li></ul></div>
     <div class="footer__col"><p class="m-text-4">Chapters</p><ul class="m-text"><li><a class="m-link" href="#services">Services</a></li><li><a class="m-link" href="#work">Work</a></li><li><a class="m-link" href="#process">Order of work</a></li><li><a class="m-link" href="#faq">Questions</a></li></ul></div>
-    <div class="footer__col"><p class="m-text-4">Elsewhere</p><ul class="m-text"><li><a data-8b-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li><li><a data-8b-placeholder="social" class="m-link" href="https://www.houzz.com/">Houzz</a></li></ul></div>
+    <div class="footer__col"><p class="m-text-4">Elsewhere</p><ul class="m-text"><li><a data-site-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li><li><a data-site-placeholder="social" class="m-link" href="https://www.houzz.com/">Houzz</a></li></ul></div>
   </div>
-  <div class="footer__legal m-text-4"><p>Licensed home improvement contractor, NYC license 0000000. Insured to $2,000,000.</p><p>© 2026 Ashlar Build LLC · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p></div>
+  <div class="footer__legal m-text-4"><p>Licensed home improvement contractor, NYC license 0000000. Insured to $2,000,000.</p><p>© 2026 Ashlar Build LLC</p></div>
 </footer>
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1147,17 +1140,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1175,15 +1168,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1223,8 +1216,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1236,11 +1229,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1287,22 +1280,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1313,10 +1306,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1325,14 +1318,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
